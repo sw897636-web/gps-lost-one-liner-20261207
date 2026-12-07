@@ -2,13 +2,15 @@
 
 A make.fun one-liner entry for "The GPS Has No Idea Where You Are": a single joke line spoken by a GPS unit to a driver who is lost.
 
+## The entry
+
 > In 200 metres, turn left onto the road that does not exist. Confidence: high.
 
 (77 characters, within the 1–200 gate)
 
 ## How it runs
 
-`python3 main.py` writes the entry line to `entry.txt` inside `$MAKEFUN_OUTPUT_DIR` (defaults to `/output`). Python standard library only; the output is deterministic.
+`python3 main.py` writes the line to `entry.txt` inside `$MAKEFUN_OUTPUT_DIR` (default `/output`).
 
 ## make.fun
 
