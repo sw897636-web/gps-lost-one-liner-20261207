@@ -6,6 +6,6 @@
 
 A make.fun entry: one joke, a single line spoken by a GPS unit to a driver who is completely lost.
 
-> In 200 metres, turn left onto the road that does not exist. I am very confident about this.
+> Destination reached. I have decided this is where you live now.
 
-`main.py` writes that line to `/output/entry.txt` (91 characters, within the 1–200 gate).
+`main.py` writes that line to `/output/entry.txt` (63 characters, within the 1–200 gate).

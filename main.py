@@ -1,6 +1,6 @@
 import os
 
-LINE = "In 200 metres, turn left onto the road that does not exist. I am very confident about this."
+LINE = "Destination reached. I have decided this is where you live now."
 
 out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 os.makedirs(out_dir, exist_ok=True)
