@@ -1,18 +1,20 @@
-"""make.fun one-liner entry: a GPS unit's joke line.
+"""GPS Lost One-Liner — make.fun entry.
 
-Writes the single GPS-spoken line to $MAKEFUN_OUTPUT_DIR/entry.txt.
+Writes the final one-line entry to entry.txt in MAKEFUN_OUTPUT_DIR.
 """
 
 import os
 
-# Gate: 1-200 characters; the line is 77.
+# The entry line: 77 characters, within the 1-200 character gate.
 LINE = "In 200 metres, turn left onto the road that does not exist. Confidence: high."
+
 
 def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
-        f.write(LINE)
+        f.write(LINE + "\n")
+
 
 if __name__ == "__main__":
     main()
