@@ -1,6 +1,6 @@
 import os
 
-LINE = "Destination reached. I have decided this is where you live now."
+LINE = "Destination reached. From now on, this is home. I don't believe in wrong turns."
 
 out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 os.makedirs(out_dir, exist_ok=True)
